@@ -2,3 +2,4 @@
 zig-out/
 zig-pkg/
 *.o
+pnpm create cloudflare@latest my-first-worker
